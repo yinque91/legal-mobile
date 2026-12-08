@@ -9,7 +9,7 @@ const SHELL_ASSETS = [
 ];
 
 // Build assets injected by vite plugin (JS, CSS, WASM) — cached best-effort
-const BUILD_ASSETS = ['./assets/wllama-DTxmcCWH.wasm', './assets/wllama-JeypyGAC.wasm', './assets/index-CFkgrErQ.css', './assets/index-0t144bdw.js', './index.html'];
+const BUILD_ASSETS = ['./assets/wllama-DTxmcCWH.wasm', './assets/wllama-JeypyGAC.wasm', './assets/index-D7ZAZP0C.css', './assets/index-Bs3T6C3F.js', './index.html'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

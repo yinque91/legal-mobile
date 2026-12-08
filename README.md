@@ -37,8 +37,8 @@ Q4_K_M
 
 下载页：
 
-- https://huggingface.co/mradermacher/LegalOne-R1-1.7B-i1-GGUF
-- 或 https://huggingface.co/mradermacher/LegalOne-1.7B-GGUF
+- 直接下载：https://github.com/yinque91/legal-mobile/releases/download/legalone-1.7b/LegalOne-1.7B.Q4_K_M.gguf
+- 来源：https://huggingface.co/mradermacher/LegalOne-1.7B-GGUF
 
 把 `.gguf` 文件传到手机（数据线、网盘、AirDrop 均可），在应用里选择导入。  
 模型会存进浏览器 OPFS，不会每次重新导入。
